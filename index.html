@@ -1,138 +1,114 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Posicionamiento Web</title>
-<style>
-    body {
-        margin: 0;
-        font-family: Arial, sans-serif;
-        display: flex;
-        height: 100vh;
-        background: #f4f4f4;
-    }
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TPD22G6T6S"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
 
-    /* PANEL IZQUIERDO */
-    .sidebar {
-        width: 30%;
-        background: linear-gradient(180deg, #0077ff, #4fc3ff);
-        padding: 30px;
-        display: flex;
-        flex-direction: column;
-        gap: 25px;
-        box-shadow: 5px 0 15px rgba(0,0,0,0.15);
-    }
+  gtag('config', 'G-TPD22G6T6S');
+</script>
+<!-- End Google Analytics -->
 
-    .sidebar h2 {
-        color: white;
-        text-align: center;
-        font-size: 2rem;
-        margin-bottom: 20px;
-    }
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
 
-    .btn {
-        background: white;
-        border: none;
-        padding: 25px;
-        font-size: 1.4rem;
-        border-radius: 12px;
-        cursor: pointer;
-        transition: .3s;
-        font-weight: bold;
-    }
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
 
-    .btn:hover {
-        background: #dff3ff;
-        transform: scale(1.05);
-    }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    /* PANEL DERECHO */
-    .content {
-        flex: 1;
-        padding: 40px;
-        background: white;
-        overflow-y: auto;
-    }
+    <title>Sorteo del Mundial 2026 | Bombos, Equipos y Formato</title>
+    <meta name="description" content="Toda la información sobre el sorteo del Mundial 2026: bombos, equipos clasificados, formato del torneo y cómo se definirán los grupos.">
 
-    .content h2 {
-        font-size: 2.3rem;
-        margin-bottom: 15px;
-    }
-
-    .content p {
-        font-size: 1.3rem;
-        line-height: 1.7;
-    }
-
-    footer {
-        position: absolute;
-        bottom: 10px;
-        right: 20px;
-        font-size: 1.1rem;
-        color: #777;
-    }
-</style>
+    <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
 
-    <div class="sidebar">
-        <h2>Posicionamiento Web</h2>
+<header>
+    <h1>Sorteo del Mundial 2026</h1>
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#equipos">Equipos</a></li>
+            <li><a href="#bombos">Bombos</a></li>
+            <li><a href="#formato">Formato</a></li>
+        </ul>
+    </nav>
+</header>
 
-        <button class="btn" onclick="mostrar('seo')">SEO</button>
-        <button class="btn" onclick="mostrar('sem')">SEM</button>
-        <button class="btn" onclick="mostrar('visibilidad')">Visibilidad en Resultados</button>
-    </div>
+<main>
 
-    <div class="content" id="info">
-        <h2>Pícale a la izquierda</h2>
-        <p>
-            El posicionamiento web es el conjunto de estrategias que permiten que un sitio aparezca en los primeros
-            lugares de los motores de búsqueda como Google.  
-            Su objetivo principal es aumentar la **visibilidad**, el **tráfico** y la **autoridad** de una página.  
-            Incluye el trabajo orgánico (SEO) y pagado (SEM).
-        </p>
-    </div>
+    <!-- INICIO -->
+    <section id="inicio" class="intro">
+        <h2>Todo sobre el sorteo del Mundial</h2>
+        <p>El Mundial 2026 tendrá un formato histórico con 48 selecciones participantes. El sorteo será el evento que definirá el camino de cada selección hacia la gran final.</p>
+        <img src="sorteo.jpg" alt="Ceremonia del sorteo del Mundial" class="hero-img">
+    </section>
 
-    <footer>Axel David Aguilar Ballesteros</footer>
+    <!-- EQUIPOS -->
+    <section id="equipos">
+        <h2>Equipos Clasificados</h2>
+        <p>Los países clasificados provienen de todas las confederaciones del mundo: UEFA, CONMEBOL, CONCACAF, CAF, AFC y OFC.</p>
+        <p>Cada equipo será ubicado en un bombo dependiendo de su ranking FIFA y región.</p>
+    </section>
 
-<script>
-    function mostrar(seccion) {
-        let info = document.getElementById("info");
+    <!-- BOMBOS -->
+    <section id="bombos" class="bombos">
+        <h2>Bombos del Sorteo</h2>
+        <p>Los 48 equipos se dividirán en 4 bombos con 12 selecciones cada uno. Los bombos se organizan principalmente por el ranking FIFA actual.</p>
 
-        if (seccion === "seo") {
-            info.innerHTML = `
-                <h2>SEO</h2>
-                <p>
-                    SEO (Search Engine Optimization) es el proceso de optimizar una página web para aparecer
-                    de manera orgánica en los primeros resultados de Google.  
-                    Incluye uso de palabras clave, velocidad del sitio, contenido optimizado, estructura correcta y enlaces.
-                </p>`;
-        }
+        <h3>Bombo 1 – Cabezas de serie</h3>
+        <ul>
+            <li>Equipos mejor posicionados en el Ranking FIFA</li>
+            <li>Incluye al anfitrión: Estados Unidos, México y Canadá*</li>
+        </ul>
 
-        if (seccion === "sem") {
-            info.innerHTML = `
-                <h2>SEM</h2>
-                <p>
-                    SEM (Search Engine Marketing) consiste en campañas pagadas dentro de Google Ads para obtener
-                    visibilidad inmediata.  
-                    Es útil para llegar a más usuarios rápidamente a través de anuncios.
-                </p>`;
-        }
+        <h3>Bombo 2 – Selecciones de alto rendimiento</h3>
+        <ul>
+            <li>Equipos con ranking elevado pero que no entraron al bombo 1</li>
+            <li>Representan un desafío para cualquier grupo</li>
+        </ul>
 
-        if (seccion === "visibilidad") {
-            info.innerHTML = `
-                <h2>Visibilidad en Resultados</h2>
-                <p>
-                    La visibilidad en resultados se refiere a qué tan frecuentemente y en qué posición aparece
-                    tu sitio en los buscadores.  
-                    Un mayor posicionamiento significa más clics, más tráfico y mejores oportunidades de venta o difusión.
-                </p>`;
-        }
-    }
-</script>
+        <h3>Bombo 3 – Selecciones competitivas</h3>
+        <ul>
+            <li>Posiciones medias del Ranking FIFA</li>
+            <li>Planteles en crecimiento con potencial sorpresa</li>
+        </ul>
+
+        <h3>Bombo 4 – Últimos clasificados</h3>
+        <ul>
+            <li>Los últimos lugares de cada confederación</li>
+            <li>Equipos que consiguieron su pase mediante repechaje</li>
+        </ul>
+
+        <p class="nota">*Los anfitriones estarán en el Bombo 1 automáticamente.</p>
+    </section>
+
+    <!-- FORMATO -->
+    <section id="formato" class="formato">
+        <h2>Formato del Mundial</h2>
+        <p>Habrá <strong>12 grupos de 4 equipos</strong>. Avanzan:</p>
+        <ul>
+            <li>Los 2 primeros de cada grupo</li>
+            <li>Los 8 mejores terceros</li>
+        </ul>
+        <p>El torneo contará con 104 partidos en total.</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Sorteo Mundial. Todos los derechos reservados.</p>
+</footer>
 
 </body>
 </html>
-|
+
+
